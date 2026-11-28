@@ -1,0 +1,28 @@
+{
+  "name": "@localcrew/admin-web",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Local Crew Admin CRM web app (Next.js + TypeScript)",
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "type-check": "tsc --noEmit",
+    "lint": "echo \"@localcrew/admin-web: lint stub\"",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@localcrew/api-client": "*",
+    "@tanstack/react-query": "^5.90.2",
+    "next": "^15.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

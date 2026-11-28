@@ -1,0 +1,12 @@
+{
+  "name": "@localcrew/public-web",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Local Crew Public SEO website (Next.js + TypeScript)",
+  "scripts": {
+    "build": "echo \"@localcrew/public-web: build stub\"",
+    "type-check": "echo \"@localcrew/public-web: type-check stub\"",
+    "lint": "echo \"@localcrew/public-web: lint stub\"",
+    "test": "echo \"@localcrew/public-web: test stub\""
+  }
+}

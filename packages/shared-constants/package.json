@@ -1,0 +1,21 @@
+{
+  "name": "@localcrew/shared-constants",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Shared service category configs and state machine transition maps",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@localcrew/shared-types": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "type-check": "tsc --noEmit",
+    "lint": "echo \"@localcrew/shared-constants: lint stub\"",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "vitest": "^5.1.2"
+  }
+}

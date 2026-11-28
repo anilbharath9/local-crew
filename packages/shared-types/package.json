@@ -1,0 +1,17 @@
+{
+  "name": "@localcrew/shared-types",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Shared TypeScript DTOs, enums, and Zod schemas",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b",
+    "type-check": "tsc --noEmit",
+    "lint": "echo \"@localcrew/shared-types: lint stub\"",
+    "test": "echo \"@localcrew/shared-types: test stub\""
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}

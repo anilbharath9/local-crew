@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Local Crew</string>
+  <string name="expo_runtime_version" translatable="false">0.0.1</string>
+</resources>

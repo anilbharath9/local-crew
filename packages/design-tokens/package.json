@@ -1,0 +1,14 @@
+{
+  "name": "@localcrew/design-tokens",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Shared design tokens (color, spacing, typography)",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "echo \"@localcrew/design-tokens: build stub\"",
+    "type-check": "echo \"@localcrew/design-tokens: type-check stub\"",
+    "lint": "echo \"@localcrew/design-tokens: lint stub\"",
+    "test": "echo \"@localcrew/design-tokens: test stub\""
+  }
+}
